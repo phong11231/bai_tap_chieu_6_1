@@ -41,3 +41,9 @@ Thumbs.db
 # --- Log / tam ---
 *.log
 *.tmp
+
+# --- File tam Word / Office (cai ~$ sinh ra khi dang MO file) ---
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
